@@ -1,0 +1,215 @@
+{
+  "name": "Rashi Garg",
+  "email": "gargrashi268@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/rashi-garg-84b002294/",
+  "github": "https://github.com/rashigarg04",
+  "location": "Haryana, India",
+  "availability": "Open to Internships & Full-Time Opportunities",
+  "roles": [
+    "Software Engineer",
+    "Full Stack Developer",
+    "AI Enthusiast"
+  ],
+  "headline": "Building Digital Experiences. Engineering Intelligent Solutions.",
+  "heroDescription": "I'm Rashi Garg, a Computer Science Engineering student passionate about building scalable web applications, intuitive digital experiences, and AI-powered solutions.",
+  "aboutParagraphs": [
+    "I'm a Computer Science Engineering student at IILM University, passionate about creating meaningful digital products through software engineering, full-stack development, and artificial intelligence.",
+    "I enjoy turning ideas into practical applications, exploring new technologies, solving problems, and continuously improving my engineering skills."
+  ],
+  "aboutHighlights": [
+    {
+      "label": "Focus Areas",
+      "value": "Full-Stack Web Engineering, REST APIs, LLM Integration & Security"
+    },
+    {
+      "label": "What I Enjoy Building",
+      "value": "Scalable web apps, multilingual voice/AI assistants & clean interactive UIs"
+    }
+  ],
+  "stats": [
+    { "value": "8.84", "label": "B.Tech CGPA" },
+    { "value": "7", "label": "Featured Projects" },
+    { "value": "2", "label": "Internships" },
+    { "value": "90.4%", "label": "Class XII Score" }
+  ],
+  "education": {
+    "degree": "B.Tech – Computer Science and Engineering",
+    "institution": "IILM University, Greater Noida",
+    "period": "2023 – 2027",
+    "cgpa": "8.84",
+    "schooling": [
+      {
+        "institution": "Mewat Model School",
+        "detail": "Class XII – 90.4%",
+        "period": "Mar 2022"
+      },
+      {
+        "institution": "Jain Public School",
+        "detail": "Class X – Secondary School",
+        "period": "Mar 2020"
+      }
+    ]
+  },
+  "journey": [
+    ["2023", "Started B.Tech CSE at IILM University, Greater Noida"],
+    ["2024", "Joined Google Developers Group (GDG) as Core Team Member"],
+    ["2025", "Completed MERN Stack Developer Internship at Coursevita"],
+    ["2026", "Completed Web Developer Internship at Skiffy / Skiify Solutions"],
+    ["2027", "Expected B.Tech CSE Graduation"]
+  ],
+  "skills": {
+    "Frontend": ["HTML", "CSS", "JavaScript", "React.js", "Tailwind CSS"],
+    "Backend": ["Node.js", "Express.js", "Django REST Framework", "FastAPI", "REST APIs"],
+    "Programming": ["Java", "Python", "C++"],
+    "Database": ["MongoDB", "MySQL", "PostgreSQL", "SQLite"],
+    "Tools": ["Git", "GitHub", "Postman", "VS Code", "Firebase"],
+    "AI & Development": ["LLM APIs", "AI integration", "NLP", "WebAuthn"]
+  },
+  "experience": [
+    {
+      "company": "Skiffy / Skiify Solutions",
+      "role": "Web Developer Intern",
+      "when": "Aug – Oct 2026",
+      "stack": ["HTML", "CSS", "JavaScript", "PHP", "React.js", "Tailwind CSS"],
+      "points": [
+        "Developing and improving responsive web interfaces across mobile and desktop viewports.",
+        "Working with HTML, CSS, JavaScript, and PHP alongside modern frontend workflows.",
+        "Improving website content, usability, and overall user experience.",
+        "Contributing to multiple web development projects and collaborating through Git/GitHub reviews."
+      ]
+    },
+    {
+      "company": "Coursevita",
+      "role": "MERN Stack Developer Intern",
+      "when": "Oct – Dec 2025",
+      "stack": ["MongoDB", "Express.js", "React.js", "Node.js", "JWT"],
+      "points": [
+        "Built full-stack applications using MongoDB, Express.js, React.js, and Node.js.",
+        "Developed RESTful APIs with JWT-based authentication following industry best practices."
+      ]
+    },
+    {
+      "company": "Google Developers Group (GDG)",
+      "role": "Core Team Member",
+      "when": "Sept 2024 – Sept 2025",
+      "stack": ["Developer Community", "Event Operations", "Sponsorships"],
+      "points": [
+        "Led end-to-end planning of large-scale technical events, managing speaker coordination, sponsorships, and logistics."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "vaani-ai",
+      "name": "Vaani AI",
+      "tag": "Multilingual Voice AI",
+      "cats": ["AI", "Full Stack"],
+      "stack": ["Python", "LLM APIs", "React.js", "Speech-to-Text", "Text-to-Speech"],
+      "summary": "AI-powered multilingual voice assistant supporting natural Hindi, English, and Hinglish conversations.",
+      "points": [
+        "AI-powered multilingual voice assistant designed for Hindi, English, and Hinglish interaction.",
+        "Integrates speech-to-text and text-to-speech pipelines for hands-free conversational workflows.",
+        "Backed by LLM prompting and structured context-aware API responses."
+      ],
+      "hue": 270
+    },
+    {
+      "id": "tasknova",
+      "name": "TaskNova",
+      "tag": "AI Productivity Platform",
+      "cats": ["AI", "Full Stack"],
+      "stack": ["Django REST Framework", "Firebase Auth", "NLP", "Web Speech API"],
+      "summary": "AI-driven smart productivity platform combining Django REST APIs, Firebase Authentication, NLP, and voice input.",
+      "points": [
+        "Built an AI-driven smart productivity platform with a Django REST Framework backend.",
+        "Secured user accounts and session workflows with Firebase Authentication.",
+        "Integrated NLP and the Web Speech API for intelligent, voice-assisted task capture."
+      ],
+      "hue": 200
+    },
+    {
+      "id": "secure-mfa",
+      "name": "Secure Multi-Factor Authentication Framework",
+      "tag": "Application Security",
+      "cats": ["Security", "Full Stack"],
+      "stack": ["React.js", "Express.js", "MongoDB", "WebAuthn", "JWT"],
+      "summary": "Multi-factor security framework combining password authentication with WebAuthn biometric verification.",
+      "points": [
+        "Combines traditional password authentication with hardware/biometric verification via WebAuthn.",
+        "Built across React, Express, and MongoDB with JWT session protection, rate limiting, and input validation."
+      ],
+      "hue": 160
+    },
+    {
+      "id": "careerbridge",
+      "name": "CareerBridge",
+      "tag": "Full-Stack Platform",
+      "cats": ["Full Stack", "AI"],
+      "stack": ["Client / Server Architecture", "JavaScript", "REST APIs"],
+      "summary": "Modular full-stack career platform with decoupled client and server repositories on GitHub.",
+      "points": [
+        "Structured with dedicated client and server modules for scalable full-stack development.",
+        "Public repository hosted on GitHub under rashigarg04/Careerbridge-AI."
+      ],
+      "hue": 220,
+      "github": "https://github.com/rashigarg04/Careerbridge-AI"
+    },
+    {
+      "id": "skillnest",
+      "name": "SkillNest",
+      "tag": "Learning Platform",
+      "cats": ["Full Stack"],
+      "stack": ["React.js", "Node.js", "Express.js", "MongoDB"],
+      "summary": "Full-stack skill development and learning platform built for structured learner growth.",
+      "points": [
+        "Full-stack web application designed around skill development and structured learning workflows.",
+        "Built with modern frontend components and RESTful backend architecture."
+      ],
+      "hue": 245
+    },
+    {
+      "id": "mojito-tracker",
+      "name": "Mojito Expense Tracker",
+      "tag": "Financial Dashboard",
+      "cats": ["Full Stack"],
+      "stack": ["React.js", "Vite", "JavaScript", "CSS"],
+      "summary": "Modern personal finance and expense tracking dashboard built with React and Vite.",
+      "points": [
+        "Fast, responsive expense tracking application built on React and Vite.",
+        "Designed as a clean modern financial dashboard for tracking spending and categories."
+      ],
+      "hue": 38
+    },
+    {
+      "id": "greenzip",
+      "name": "GreenZip",
+      "tag": "Featured Software Project",
+      "cats": ["Full Stack"],
+      "stack": ["Web Application", "JavaScript", "Full Stack"],
+      "summary": "Software project crafted by Rashi Garg — reach out for a technical walkthrough or source code.",
+      "points": [
+        "Software engineering project included in Rashi's portfolio showcase.",
+        "Contact Rashi directly for a live walkthrough and architecture details."
+      ],
+      "hue": 145
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Full Stack Web Development",
+      "issuer": "Udemy"
+    },
+    {
+      "title": "Programming in C",
+      "issuer": "Infosys Springboard"
+    },
+    {
+      "title": "Cybersecurity Virtual Internship (Grade O)",
+      "issuer": "EduSkills Foundation"
+    },
+    {
+      "title": "Gen AI 101",
+      "issuer": "FutureSkills Prime"
+    }
+  ]
+}
