@@ -11,12 +11,15 @@ import { Education } from './components/Education';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { ChatWidget } from './components/ChatWidget';
+import { CommandPalette } from './components/CommandPalette';
 
 export default function App() {
   const [introDone, setIntroDone] = useState(() =>
     typeof window !== 'undefined' &&
     window.matchMedia?.('(prefers-reduced-motion: reduce)').matches
   );
+  const [paletteOpen, setPaletteOpen] = useState(false);
+  const [chatOpen, setChatOpen] = useState(false);
 
   useEffect(() => {
     if (introDone) return;
@@ -48,7 +51,7 @@ export default function App() {
         )}
       </AnimatePresence>
 
-      <Navbar />
+      <Navbar onOpenCommandPalette={() => setPaletteOpen(true)} />
       <main>
         <Hero />
         <About />
@@ -60,7 +63,12 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
-      <ChatWidget />
+      <ChatWidget open={chatOpen} onOpenChange={setChatOpen} />
+      <CommandPalette
+        open={paletteOpen}
+        onOpenChange={setPaletteOpen}
+        onOpenChat={() => setChatOpen(true)}
+      />
     </MotionConfig>
   );
 }

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import { Download, Menu, X } from 'lucide-react';
+import { Command, Download, Menu, X } from 'lucide-react';
 
 const NAV_LINKS = [
   { id: 'about', label: 'About' },
@@ -11,7 +11,11 @@ const NAV_LINKS = [
   { id: 'contact', label: 'Contact' },
 ];
 
-export function Navbar() {
+interface NavbarProps {
+  onOpenCommandPalette: () => void;
+}
+
+export function Navbar({ onOpenCommandPalette }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeId, setActiveId] = useState('');
   const [scrolled, setScrolled] = useState(false);
@@ -89,6 +93,18 @@ export function Navbar() {
               </a>
             );
           })}
+
+          <button
+            type="button"
+            className="nav-kbd"
+            onClick={onOpenCommandPalette}
+            aria-label="Open command palette (Ctrl+K or Cmd+K)"
+            title="Command Palette (Ctrl+K / Cmd+K)"
+          >
+            <Command size={13} />
+            <span>K</span>
+          </button>
+
           <a className="nav-cta" href="/Rashi_Resume.pdf" download>
             <Download size={14} />
             Resume
@@ -127,6 +143,17 @@ export function Navbar() {
                 {link.label}
               </a>
             ))}
+            <button
+              type="button"
+              className="btn"
+              onClick={() => {
+                setMenuOpen(false);
+                onOpenCommandPalette();
+              }}
+            >
+              <Command size={15} />
+              Command Palette
+            </button>
             <a
               className="btn p"
               href="/Rashi_Resume.pdf"

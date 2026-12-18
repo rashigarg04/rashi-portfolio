@@ -10,15 +10,18 @@ interface ChatMessage {
 }
 
 const STARTER_CHIPS = [
-  'Who is Rashi?',
-  'What technologies does she work with?',
-  'Tell me about her projects.',
+  'Tell me about Rashi.',
+  'What projects has she built?',
+  'What technologies does she know?',
   'What internship experience does she have?',
-  'What is her educational background?',
+  'Why should we hire her?',
   'Is she available for internships?',
-  'How can I contact her?',
-  'What makes her interested in software development?',
 ];
+
+interface ChatWidgetProps {
+  open: boolean;
+  onOpenChange: (open: boolean) => void;
+}
 
 function formatTime(date = new Date()) {
   return date.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
@@ -63,8 +66,7 @@ function renderFormattedText(text: string) {
   });
 }
 
-export function ChatWidget() {
-  const [open, setOpen] = useState(false);
+export function ChatWidget({ open, onOpenChange }: ChatWidgetProps) {
   const [messages, setMessages] = useState<ChatMessage[]>(() => [
     createInitialMessage(),
   ]);
@@ -87,11 +89,11 @@ export function ChatWidget() {
   useEffect(() => {
     if (!open) return;
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setOpen(false);
+      if (e.key === 'Escape') onOpenChange(false);
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [open]);
+  }, [open, onOpenChange]);
 
   const sendMessage = async (text: string) => {
     const trimmed = text.trim();
@@ -144,7 +146,7 @@ export function ChatWidget() {
       <motion.button
         type="button"
         className="fab"
-        onClick={() => setOpen((prev) => !prev)}
+        onClick={() => onOpenChange(!open)}
         aria-label={open ? 'Close Rashi AI chat' : 'Open Rashi AI chat'}
         animate={open ? { y: 0 } : { y: [0, -6, 0] }}
         transition={

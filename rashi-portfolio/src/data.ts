@@ -17,6 +17,7 @@ export interface ProjectItem {
   summary: string;
   points: string[];
   hue: number;
+  image: string;
   github?: string;
   demoUrl?: string;
 }
@@ -24,6 +25,8 @@ export interface ProjectItem {
 export interface CertificationItem {
   title: string;
   issuer: string;
+  date?: string;
+  image?: string;
 }
 
 export interface SchoolingItem {

@@ -139,6 +139,9 @@ function buildFallbackReply(query) {
   const q = query.toLowerCase();
   const p = profile;
 
+  if (/why.*hire|good candidate|strength|stand out/.test(q)) {
+    return 'Rashi combines full-stack engineering (React, TypeScript, Node.js, Django REST, FastAPI) with practical AI and security projects (multilingual voice AI, WebAuthn biometric MFA, ThreatEye), two software internships (Skiffy / Skiify Solutions and Coursevita), and GDG event leadership.';
+  }
   if (/contact|reach|email|hire|connect/.test(q)) {
     return `You can reach Rashi at ${p.email}, on LinkedIn (${p.linkedin}), or on GitHub (${p.github}).`;
   }
@@ -148,23 +151,29 @@ function buildFallbackReply(query) {
   if (/interest|passion|motivat|why.*software|enjoy/.test(q)) {
     return `${p.aboutParagraphs.join(' ')}`;
   }
-  if (/vaani|skillnest|tasknova|greenzip|mojito|careerbridge|webauthn|mfa/.test(q)) {
+  if (/vaani|tasknova|mojito|expense|greenzip|campus|threateye|threat|webauthn|mfa|biometric|careerbridge/.test(q)) {
     const matched = p.projects.find((proj) => {
       const name = proj.name.toLowerCase();
       return (
         q.includes(name) ||
         (/vaani/.test(q) && /vaani/.test(name)) ||
-        (/skillnest/.test(q) && /skillnest/.test(name)) ||
         (/tasknova/.test(q) && /tasknova/.test(name)) ||
+        (/(mojito|expense)/.test(q) && /mojito/.test(name)) ||
         (/greenzip/.test(q) && /greenzip/.test(name)) ||
-        (/mojito/.test(q) && /mojito/.test(name)) ||
+        (/campus/.test(q) && /campus/.test(name)) ||
+        (/(threateye|threat)/.test(q) && /threateye/.test(name)) ||
         (/careerbridge/.test(q) && /careerbridge/.test(name)) ||
-        (/(webauthn|mfa)/.test(q) && /multi-factor/.test(name))
+        (/(webauthn|mfa|biometric)/.test(q) && /multi-factor/.test(name))
       );
     });
     if (matched) {
-      const repoNote = matched.github ? ` Repo: ${matched.github}` : '';
-      return `${matched.name} (${matched.tag}): ${matched.summary} Stack: ${matched.stack.join(', ')}.${repoNote}`;
+      const links = [
+        matched.github ? `GitHub: ${matched.github}` : '',
+        matched.demoUrl ? `Live Demo: ${matched.demoUrl}` : '',
+      ]
+        .filter(Boolean)
+        .join(' · ');
+      return `${matched.name} (${matched.tag}): ${matched.summary} Stack: ${matched.stack.join(', ')}.${links ? ` ${links}` : ''}`;
     }
   }
   if (/skill|react|tech|stack|python|node|django|mongo|fastapi|java/.test(q)) {

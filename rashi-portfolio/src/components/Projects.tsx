@@ -1,145 +1,10 @@
 import { useEffect, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
-import {
-  ArrowUpRight,
-  BarChart3,
-  BookOpen,
-  ExternalLink,
-  Fingerprint,
-  GitBranch,
-  Github,
-  Layers,
-  Mic,
-  Sparkles,
-  X,
-} from 'lucide-react';
+import { ArrowUpRight, ExternalLink, Github, X } from 'lucide-react';
 import { profile, ProjectItem } from '../data';
 
 const CATEGORIES = ['All', 'Full Stack', 'AI', 'Security'];
-
-const BENTO_SPANS = [7, 5, 5, 7, 4, 4, 4];
-
-function ProjectPreview({ project }: { project: ProjectItem }) {
-  const accent = `hsl(${project.hue} 85% 65%)`;
-  const soft = `hsl(${project.hue} 85% 65% / 0.14)`;
-
-  const renderVisual = () => {
-    switch (project.id) {
-      case 'vaani-ai':
-        return (
-          <div className="pv-inner pv-voice">
-            <div className="pv-chip" style={{ borderColor: accent, color: accent }}>
-              <Mic size={13} /> HI · EN · Hinglish
-            </div>
-            <div className="pv-bars" aria-hidden="true">
-              {[24, 44, 62, 36, 72, 48, 56, 30, 64, 40].map((h, idx) => (
-                <span
-                  key={idx}
-                  style={{ height: `${h}%`, background: accent }}
-                />
-              ))}
-            </div>
-            <div className="pv-caption">STT → LLM → TTS Pipeline</div>
-          </div>
-        );
-
-      case 'tasknova':
-        return (
-          <div className="pv-inner pv-list">
-            <div className="pv-chip" style={{ borderColor: accent, color: accent }}>
-              <Sparkles size={13} /> NLP · Web Speech
-            </div>
-            <div className="pv-rows" aria-hidden="true">
-              <div className="pv-row">
-                <span className="pv-dot" style={{ background: accent }} />
-                <span className="pv-bar w80" />
-              </div>
-              <div className="pv-row">
-                <span className="pv-dot" style={{ background: accent }} />
-                <span className="pv-bar w60" />
-              </div>
-              <div className="pv-row">
-                <span className="pv-dot" style={{ background: accent }} />
-                <span className="pv-bar w70" />
-              </div>
-            </div>
-          </div>
-        );
-
-      case 'secure-mfa':
-        return (
-          <div className="pv-inner pv-center">
-            <div className="pv-ring" style={{ borderColor: accent, background: soft }}>
-              <Fingerprint size={28} style={{ color: accent }} />
-            </div>
-            <div className="pv-caption">Password + WebAuthn Biometric</div>
-          </div>
-        );
-
-      case 'careerbridge':
-        return (
-          <div className="pv-inner pv-arch">
-            <div className="pv-node" style={{ borderColor: accent }}>
-              Client UI
-            </div>
-            <span className="pv-line" style={{ background: accent }} />
-            <div className="pv-node" style={{ borderColor: accent, background: soft }}>
-              <GitBranch size={13} /> API
-            </div>
-            <span className="pv-line" style={{ background: accent }} />
-            <div className="pv-node" style={{ borderColor: accent }}>
-              Server
-            </div>
-          </div>
-        );
-
-      case 'skillnest':
-        return (
-          <div className="pv-inner pv-center">
-            <div className="pv-ring" style={{ borderColor: accent, background: soft }}>
-              <BookOpen size={24} style={{ color: accent }} />
-            </div>
-            <div className="pv-caption">Structured Learning Platform</div>
-          </div>
-        );
-
-      case 'mojito-tracker':
-        return (
-          <div className="pv-inner pv-chart">
-            <div className="pv-chip" style={{ borderColor: accent, color: accent }}>
-              <BarChart3 size={13} /> React + Vite
-            </div>
-            <div className="pv-cols" aria-hidden="true">
-              {[42, 68, 54, 86, 62, 74].map((h, idx) => (
-                <span key={idx} style={{ height: `${h}%`, background: accent }} />
-              ))}
-            </div>
-          </div>
-        );
-
-      default:
-        return (
-          <div className="pv-inner pv-center">
-            <div className="pv-ring" style={{ borderColor: accent, background: soft }}>
-              <Layers size={24} style={{ color: accent }} />
-            </div>
-            <div className="pv-caption">{project.tag}</div>
-          </div>
-        );
-    }
-  };
-
-  return (
-    <div
-      className="proj-thumb"
-      style={{
-        background: `radial-gradient(circle at 80% 20%, ${soft}, rgba(255,255,255,0.015) 70%)`,
-      }}
-    >
-      {renderVisual()}
-    </div>
-  );
-}
+const BENTO_SPANS = [7, 5, 4, 4, 4, 4, 4, 4];
 
 export function Projects() {
   const [filter, setFilter] = useState('All');
@@ -163,7 +28,8 @@ export function Projects() {
       <span className="eyebrow">03 · Selected Work</span>
       <h2>Featured Projects</h2>
       <p className="lead">
-        Full-stack web platforms, voice &amp; NLP assistants, and security systems.
+        Full-stack platforms, multilingual AI assistants, and security systems built
+        with modern web technologies.
       </p>
 
       <div className="tabs" role="tablist" aria-label="Filter projects by category">
@@ -184,7 +50,6 @@ export function Projects() {
       <div className={filter === 'All' ? 'bento-grid' : 'grid'}>
         {visibleProjects.map((proj, index) => {
           const span = filter === 'All' ? BENTO_SPANS[index] ?? 4 : undefined;
-          const githubUrl = proj.github || profile.github;
 
           return (
             <motion.article
@@ -207,7 +72,17 @@ export function Projects() {
               }}
               aria-label={`Inspect ${proj.name}`}
             >
-              <ProjectPreview project={proj} />
+              <div className="proj-media">
+                <img
+                  src={proj.image}
+                  alt={`${proj.name} preview`}
+                  width={1200}
+                  height={750}
+                  loading="lazy"
+                  decoding="async"
+                />
+                <div className="proj-media-overlay" aria-hidden="true" />
+              </div>
 
               <div className="proj-body">
                 <div className="proj-top">
@@ -228,31 +103,40 @@ export function Projects() {
                 </div>
 
                 <div className="proj-actions">
-                  <a
-                    href={githubUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="proj-btn"
-                    onClick={(e) => e.stopPropagation()}
-                    aria-label={
-                      proj.github
-                        ? `View ${proj.name} repository on GitHub`
-                        : `View Rashi's GitHub profile for ${proj.name}`
-                    }
-                  >
-                    <Github size={14} />
-                    {proj.github ? 'GitHub Repo' : 'GitHub'}
-                  </a>
-
                   {proj.demoUrl && (
                     <a
                       href={proj.demoUrl}
-                      target="_blank"
-                      rel="noreferrer"
+                      target={proj.demoUrl === '#' ? undefined : '_blank'}
+                      rel={proj.demoUrl === '#' ? undefined : 'noreferrer'}
                       className="proj-btn primary"
-                      onClick={(e) => e.stopPropagation()}
+                      title={
+                        proj.demoUrl === '#'
+                          ? 'Add your live demo URL in shared/profile.json'
+                          : undefined
+                      }
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        if (proj.demoUrl === '#') {
+                          e.preventDefault();
+                          setSelected(proj);
+                        }
+                      }}
                     >
                       Live Demo <ExternalLink size={13} />
+                    </a>
+                  )}
+
+                  {proj.github && (
+                    <a
+                      href={proj.github}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="proj-btn"
+                      onClick={(e) => e.stopPropagation()}
+                      aria-label={`View ${proj.name} on GitHub`}
+                    >
+                      <Github size={14} />
+                      GitHub
                     </a>
                   )}
 
@@ -306,8 +190,13 @@ export function Projects() {
                 </button>
               </div>
 
-              <div style={{ marginTop: 16 }}>
-                <ProjectPreview project={selected} />
+              <div className="modal-media">
+                <img
+                  src={selected.image}
+                  alt={`${selected.name} preview`}
+                  width={1200}
+                  height={750}
+                />
               </div>
 
               <ul className="modal-list">
@@ -324,29 +213,38 @@ export function Projects() {
                 ))}
               </div>
 
-              <div className="btns" style={{ marginTop: 22 }}>
-                <a
-                  className="btn p"
-                  href={selected.github || profile.github}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <Github size={16} />
-                  {selected.github ? 'View Repository' : 'View GitHub Profile'}
-                  <ExternalLink size={14} />
-                </a>
-                {selected.demoUrl && (
-                  <a
-                    className="btn"
-                    href={selected.demoUrl}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Live Demo
-                    <ExternalLink size={14} />
-                  </a>
-                )}
-              </div>
+              {(selected.demoUrl || selected.github) && (
+                <div className="btns" style={{ marginTop: 22 }}>
+                  {selected.demoUrl && (
+                    <a
+                      className="btn p"
+                      href={selected.demoUrl}
+                      target={selected.demoUrl === '#' ? undefined : '_blank'}
+                      rel={selected.demoUrl === '#' ? undefined : 'noreferrer'}
+                      onClick={(e) => {
+                        if (selected.demoUrl === '#') {
+                          e.preventDefault();
+                        }
+                      }}
+                    >
+                      Live Demo
+                      <ExternalLink size={14} />
+                    </a>
+                  )}
+                  {selected.github && (
+                    <a
+                      className={`btn ${selected.demoUrl ? '' : 'p'}`}
+                      href={selected.github}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      <Github size={16} />
+                      View Repository
+                      <ExternalLink size={14} />
+                    </a>
+                  )}
+                </div>
+              )}
             </motion.div>
           </motion.div>
         )}

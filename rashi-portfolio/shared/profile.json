@@ -19,7 +19,7 @@
   "aboutHighlights": [
     {
       "label": "Focus Areas",
-      "value": "Full-Stack Web Engineering, REST APIs, LLM Integration & Security"
+      "value": "Full-Stack Web Engineering, REST APIs, LLM Integration & Application Security"
     },
     {
       "label": "What I Enjoy Building",
@@ -28,7 +28,7 @@
   ],
   "stats": [
     { "value": "8.84", "label": "B.Tech CGPA" },
-    { "value": "7", "label": "Featured Projects" },
+    { "value": "8", "label": "Featured Projects" },
     { "value": "2", "label": "Internships" },
     { "value": "90.4%", "label": "Class XII Score" }
   ],
@@ -52,7 +52,7 @@
   },
   "journey": [
     ["2023", "Started B.Tech CSE at IILM University, Greater Noida"],
-    ["2024", "Joined Google Developers Group (GDG) as Core Team Member"],
+    ["2024", "Joined Google Developers Group (GDG) as Event Manager & Core Team Member"],
     ["2025", "Completed MERN Stack Developer Internship at Coursevita"],
     ["2026", "Completed Web Developer Internship at Skiffy / Skiify Solutions"],
     ["2027", "Expected B.Tech CSE Graduation"]
@@ -72,10 +72,9 @@
       "when": "Aug – Oct 2026",
       "stack": ["HTML", "CSS", "JavaScript", "PHP", "React.js", "Tailwind CSS"],
       "points": [
-        "Developing and improving responsive web interfaces across mobile and desktop viewports.",
-        "Working with HTML, CSS, JavaScript, and PHP alongside modern frontend workflows.",
-        "Improving website content, usability, and overall user experience.",
-        "Contributing to multiple web development projects and collaborating through Git/GitHub reviews."
+        "Engineered and refined responsive web interfaces using HTML, CSS, JavaScript, and PHP across desktop and mobile viewports.",
+        "Contributed frontend development, UI enhancements, and layout optimization across multiple client projects including AGT, GreenZip, Dream-House, and Skiffy AI Sales Agent.",
+        "Improved website content structure, visual consistency, and overall user experience through iterative code reviews."
       ]
     },
     {
@@ -84,17 +83,18 @@
       "when": "Oct – Dec 2025",
       "stack": ["MongoDB", "Express.js", "React.js", "Node.js", "JWT"],
       "points": [
-        "Built full-stack applications using MongoDB, Express.js, React.js, and Node.js.",
-        "Developed RESTful APIs with JWT-based authentication following industry best practices."
+        "Built full-stack web applications with MongoDB, Express.js, React.js, and Node.js.",
+        "Designed and implemented RESTful APIs with JWT-based authentication following industry best practices."
       ]
     },
     {
       "company": "Google Developers Group (GDG)",
-      "role": "Core Team Member",
+      "role": "Event Manager & Core Team Member",
       "when": "Sept 2024 – Sept 2025",
-      "stack": ["Developer Community", "Event Operations", "Sponsorships"],
+      "stack": ["Event Management", "Team Collaboration", "Community Engagement"],
       "points": [
-        "Led end-to-end planning of large-scale technical events, managing speaker coordination, sponsorships, and logistics."
+        "Served as Event Manager coordinating end-to-end technical workshops, speaker sessions, and developer meetups.",
+        "Collaborated across core organizing teams on sponsorships, logistics, and campus developer community engagement."
       ]
     }
   ],
@@ -104,14 +104,16 @@
       "name": "Vaani AI",
       "tag": "Multilingual Voice AI",
       "cats": ["AI", "Full Stack"],
-      "stack": ["Python", "LLM APIs", "React.js", "Speech-to-Text", "Text-to-Speech"],
-      "summary": "AI-powered multilingual voice assistant supporting natural Hindi, English, and Hinglish conversations.",
+      "stack": ["React.js", "Node.js", "Express.js", "Tailwind CSS", "Gnani STT/TTS"],
+      "summary": "AI-powered multilingual voice assistant supporting natural Hindi, English, and Hinglish conversations with speech-to-text and text-to-speech.",
       "points": [
-        "AI-powered multilingual voice assistant designed for Hindi, English, and Hinglish interaction.",
-        "Integrates speech-to-text and text-to-speech pipelines for hands-free conversational workflows.",
-        "Backed by LLM prompting and structured context-aware API responses."
+        "Built an AI-powered multilingual voice assistant supporting Hindi (Devanagari), English, and Hinglish interactions.",
+        "Integrated real-time speech-to-text and text-to-speech pipelines with a React + Vite frontend and Express backend."
       ],
-      "hue": 270
+      "hue": 270,
+      "image": "/projects/vaani-ai.png",
+      "github": "https://github.com/rashigarg04/Vaani-AI",
+      "demoUrl": "#"
     },
     {
       "id": "tasknova",
@@ -119,89 +121,145 @@
       "tag": "AI Productivity Platform",
       "cats": ["AI", "Full Stack"],
       "stack": ["Django REST Framework", "Firebase Auth", "NLP", "Web Speech API"],
-      "summary": "AI-driven smart productivity platform combining Django REST APIs, Firebase Authentication, NLP, and voice input.",
+      "summary": "AI-driven smart productivity platform combining Django REST APIs, Firebase Authentication, NLP, and Web Speech API voice capture.",
       "points": [
-        "Built an AI-driven smart productivity platform with a Django REST Framework backend.",
-        "Secured user accounts and session workflows with Firebase Authentication.",
-        "Integrated NLP and the Web Speech API for intelligent, voice-assisted task capture."
+        "Developed an AI-driven smart productivity and task management platform backed by Django REST Framework.",
+        "Integrated Firebase Authentication alongside NLP and Web Speech API for voice-assisted task workflows."
       ],
-      "hue": 200
-    },
-    {
-      "id": "secure-mfa",
-      "name": "Secure Multi-Factor Authentication Framework",
-      "tag": "Application Security",
-      "cats": ["Security", "Full Stack"],
-      "stack": ["React.js", "Express.js", "MongoDB", "WebAuthn", "JWT"],
-      "summary": "Multi-factor security framework combining password authentication with WebAuthn biometric verification.",
-      "points": [
-        "Combines traditional password authentication with hardware/biometric verification via WebAuthn.",
-        "Built across React, Express, and MongoDB with JWT session protection, rate limiting, and input validation."
-      ],
-      "hue": 160
-    },
-    {
-      "id": "careerbridge",
-      "name": "CareerBridge",
-      "tag": "Full-Stack Platform",
-      "cats": ["Full Stack", "AI"],
-      "stack": ["Client / Server Architecture", "JavaScript", "REST APIs"],
-      "summary": "Modular full-stack career platform with decoupled client and server repositories on GitHub.",
-      "points": [
-        "Structured with dedicated client and server modules for scalable full-stack development.",
-        "Public repository hosted on GitHub under rashigarg04/Careerbridge-AI."
-      ],
-      "hue": 220,
-      "github": "https://github.com/rashigarg04/Careerbridge-AI"
-    },
-    {
-      "id": "skillnest",
-      "name": "SkillNest",
-      "tag": "Learning Platform",
-      "cats": ["Full Stack"],
-      "stack": ["React.js", "Node.js", "Express.js", "MongoDB"],
-      "summary": "Full-stack skill development and learning platform built for structured learner growth.",
-      "points": [
-        "Full-stack web application designed around skill development and structured learning workflows.",
-        "Built with modern frontend components and RESTful backend architecture."
-      ],
-      "hue": 245
+      "hue": 205,
+      "image": "/projects/tasknova.png",
+      "github": "https://github.com/rashigarg04/TaskNova",
+      "demoUrl": "https://task-nova-seven.vercel.app"
     },
     {
       "id": "mojito-tracker",
       "name": "Mojito Expense Tracker",
       "tag": "Financial Dashboard",
       "cats": ["Full Stack"],
-      "stack": ["React.js", "Vite", "JavaScript", "CSS"],
-      "summary": "Modern personal finance and expense tracking dashboard built with React and Vite.",
+      "stack": ["React.js", "Vite", "JavaScript", "CSS3", "Frankfurter API"],
+      "summary": "Responsive expense tracking dashboard with categorized spending bars, real-time totals, live currency conversion, and offline fallback.",
       "points": [
-        "Fast, responsive expense tracking application built on React and Vite.",
-        "Designed as a clean modern financial dashboard for tracking spending and categories."
+        "Built a modern dark-themed financial dashboard using React, Vite, and CSS3 for managing daily expenses and categories.",
+        "Integrated the Frankfurter API for live currency conversion with graceful offline fallback support."
       ],
-      "hue": 38
+      "hue": 38,
+      "image": "/projects/mojito.png",
+      "github": "https://github.com/rashigarg04/Expense-tracker-app",
+      "demoUrl": "https://expense-tracker-app-nine-rho.vercel.app"
     },
     {
       "id": "greenzip",
       "name": "GreenZip",
-      "tag": "Featured Software Project",
+      "tag": "Multi-Page Web Platform",
       "cats": ["Full Stack"],
-      "stack": ["Web Application", "JavaScript", "Full Stack"],
-      "summary": "Software project crafted by Rashi Garg — reach out for a technical walkthrough or source code.",
+      "stack": ["HTML5", "CSS3", "JavaScript", "Python"],
+      "summary": "Multi-page agricultural and food-export product showcase covering pulses, spices, fresh/canned produce, and contact workflows.",
       "points": [
-        "Software engineering project included in Rashi's portfolio showcase.",
-        "Contact Rashi directly for a live walkthrough and architecture details."
+        "Built a multi-page product catalog and company website featuring dedicated category pages for pulses, spices, rice, and produce.",
+        "Automated repetitive HTML content updates across product pages using Python utility scripts."
       ],
-      "hue": 145
+      "hue": 152,
+      "image": "/projects/greenzip.png",
+      "github": "https://github.com/rashigarg04/GreenZip",
+      "demoUrl": "#"
+    },
+    {
+      "id": "secure-mfa",
+      "name": "Secure Multi-Factor Authentication Framework Using Biometric Verification",
+      "tag": "Application Security",
+      "cats": ["Security", "Full Stack"],
+      "stack": ["React.js", "Express.js", "MongoDB", "WebAuthn", "JWT"],
+      "summary": "Production-style MFA framework pairing bcrypt/JWT password authentication with FIDO2 / WebAuthn biometric verification.",
+      "points": [
+        "Implemented password authentication using bcryptjs and JWT alongside passwordless FIDO2 / WebAuthn biometric verification (Windows Hello, Touch ID, security keys).",
+        "Added a security dashboard for session monitoring, device enrollment management, and authentication audit logging."
+      ],
+      "hue": 190,
+      "image": "/projects/secure-mfa.png",
+      "github": "https://github.com/rashigarg04/Secure_Multifactor_authentication_framework_using_biometric_verifications",
+      "demoUrl": "#"
+    },
+    {
+      "id": "campus-spot-finder",
+      "name": "Campus Spot Finder",
+      "tag": "Location Discovery App",
+      "cats": ["Full Stack"],
+      "stack": ["React.js", "TypeScript", "Vite", "Tailwind CSS", "Leaflet"],
+      "summary": "Location-based campus discovery app with interactive Leaflet maps, live occupancy check-ins, and community ratings.",
+      "points": [
+        "Built an interactive map and search experience using React, TypeScript, Vite, Tailwind CSS, and Leaflet.",
+        "Added live occupancy check-in/check-out tracking, amenity filtering, community ratings, and spot submissions."
+      ],
+      "hue": 235,
+      "image": "/projects/campus-spot-finder.png",
+      "github": "https://github.com/rashigarg04/Campus-Study-Spot",
+      "demoUrl": "#"
+    },
+    {
+      "id": "threat-eye",
+      "name": "ThreatEye",
+      "tag": "Security Application",
+      "cats": ["Security", "AI"],
+      "stack": ["FastAPI", "MongoDB", "Python", "REST APIs"],
+      "summary": "Security-focused application built with FastAPI and MongoDB for structured threat monitoring and backend analysis.",
+      "points": [
+        "Designed a high-performance security backend using FastAPI and MongoDB for storing and querying security events.",
+        "Focused on clean REST API endpoints and structured threat-analysis workflows."
+      ],
+      "hue": 350,
+      "image": "/projects/threat-eye.png",
+      "demoUrl": "#"
+    },
+    {
+      "id": "careerbridge-ai",
+      "name": "CareerBridge AI",
+      "tag": "Currently Working On · Full-Stack AI",
+      "cats": ["AI", "Full Stack"],
+      "stack": ["Client / Server Architecture", "JavaScript", "REST APIs", "AI"],
+      "summary": "Currently in active development — modular full-stack AI career platform with decoupled client and server architecture.",
+      "points": [
+        "Currently building a full-stack AI career platform structured with separate client and server modules.",
+        "Active repository hosted on GitHub under rashigarg04/Careerbridge-AI."
+      ],
+      "hue": 280,
+      "image": "/projects/careerbridge-ai.png",
+      "github": "https://github.com/rashigarg04/Careerbridge-AI",
+      "demoUrl": "#"
     }
   ],
   "certifications": [
     {
-      "title": "Full Stack Web Development",
-      "issuer": "Udemy"
+      "title": "Programming in Core Java",
+      "issuer": "Infosys Springboard",
+      "date": "Nov 2024",
+      "image": "/certificates/infosys-java.png"
+    },
+    {
+      "title": "Python Fundamentals",
+      "issuer": "Infosys Springboard",
+      "date": "Jun 2024",
+      "image": "/certificates/infosys-python.png"
     },
     {
       "title": "Programming in C",
-      "issuer": "Infosys Springboard"
+      "issuer": "Infosys Springboard",
+      "date": "Jun 2024",
+      "image": "/certificates/infosys-c.png"
+    },
+    {
+      "title": "MERN Stack Developer Internship",
+      "issuer": "Coursevita",
+      "date": "Oct – Dec 2025"
+    },
+    {
+      "title": "Software Division Internship (3 Months)",
+      "issuer": "DefendAir Technologies",
+      "date": "Feb – Apr 2025",
+      "image": "/certificates/defendair-internship.jpg"
+    },
+    {
+      "title": "Full Stack Web Development",
+      "issuer": "Udemy"
     },
     {
       "title": "Cybersecurity Virtual Internship (Grade O)",
@@ -210,6 +268,12 @@
     {
       "title": "Gen AI 101",
       "issuer": "FutureSkills Prime"
+    },
+    {
+      "title": "Certificate of Appreciation",
+      "issuer": "Coding Blocks",
+      "date": "Dec 2024",
+      "image": "/certificates/coding-blocks.png"
     }
   ]
 }

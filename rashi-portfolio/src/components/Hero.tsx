@@ -112,10 +112,12 @@ export function Hero() {
           style={{ perspective: 900 }}
         >
           <img
-            src="/rashi.png"
+            src="/rashi-profile.jpg"
             alt="Portrait of Rashi Garg"
             width={360}
-            height={450}
+            height={432}
+            decoding="async"
+            fetchPriority="high"
           />
           <div className="portrait-vignette" aria-hidden="true" />
         </motion.div>
